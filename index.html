@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Скоро запуск</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100dvh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background: radial-gradient(circle at top, #1e293b, var(--bg));
+      color: var(--text);
+      font: 16px/1.6 system-ui, -apple-system, sans-serif;
+    }
+    .card {
+      width: 100%;
+      max-width: 520px;
+      padding: 40px 32px;
+      border-radius: 20px;
+      background: color-mix(in srgb, var(--card) 88%, transparent);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.14);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+    h1 { font-size: clamp(28px, 5vw, 36px); line-height: 1.2; margin-bottom: 12px; }
+    p { color: var(--muted); margin-bottom: 24px; }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="badge">Технические работы</div>
+    <h1>Скоро вернёмся</h1>
+    <p>Сайт обновляется.</a>
+  </main>
+</body>
+</html>
