@@ -1,12 +1,18 @@
 {
   "badges": {
-    "neo": {
+    "neo_dev": {
       "title": "TikTok Neo",
-      "description": "Официальный значок TikTok Neo",
+      "description": "Официальный разработчик TikTok Neo",
       "icon": "builtin:neo"
+    },
+    "cat": {
+      "title": "Пушистая серость",
+      "description": "Особый значок TikTok Neo",
+      "icon": "/badges/cat.png"
     }
   },
   "users": {
-    "7245323141177476097": "neo"
+    "7245323141177476097": "neo_dev",
+    "7462820721258284075": "cat"
   }
 }
