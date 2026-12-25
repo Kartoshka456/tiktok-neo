@@ -1,0 +1,12 @@
+{
+  "badges": {
+    "neo": {
+      "title": "TikTok Neo",
+      "description": "Официальный значок TikTok Neo",
+      "icon": "builtin:neo"
+    }
+  },
+  "users": {
+    "7245323141177476097": "neo"
+  }
+}
